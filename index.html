@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/spotify.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="grid">
+
+        <div class="grid-item-1">
+            <nav>
+                <div class="left-nav">
+                    <div class="logo">
+                        <img src="images/logo.png" width="32" alt="">
+                    </div>
+                    <div class="home">
+                        <div class="home-logo">
+                            <img src="images/home.svg" width="24" alt="">
+                        </div>
+                        <button class="search">
+                            <img src="images/search.svg" alt="">
+                            <input type="text" id="search" class="search" placeholder="What do you want to play?">
+                            <div class="line"></div>
+                            <img src="images/cart.svg" class="cart" alt="">
+                        </button>
+                    </div>
+                </div>
+                <div class="right-nav">
+                    <div>
+                        <a href="">Premium</a>
+                        <a href="">Support</a>
+                        <a href="">Downlaod</a>
+                        <div class="line"></div>
+                    </div>
+                    <div class="download-button">
+                        <a href="/download">
+                            <img src="images/download.svg" alt="">
+                            <span>Install App</span>
+                        </a>
+                    </div>
+                    <div class="login-buttons">
+                        <button class="signup">Sign up</button>
+                        <button class="login">Log in</button>
+                    </div>
+                    <div class="menu">
+                        <img src="images/menu.svg" class="menu-icon" alt="">
+                        <img src="images/cross.svg" class="cross-icon" alt="">
+                        <div class="options hidden">
+                            <div>
+                                <a href="#">
+                                    <span>Premiun</span>
+                                    <div><img src="images/link.svg" alt=""></div>
+                                </a>
+                            </div>
+                            <div>
+                                <a href="#">
+                                    <span>Support</span>
+                                    <div><img src="images/link.svg" alt=""></div>
+                                </a>
+                            </div>
+                            <div>
+                                <a href="#">
+                                    <span>Dpwnload</span>
+                                    <div><img src="images/link.svg" alt=""></div>
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="grid-item-2">
+            <aside>
+                <div class="header">
+                    <div>Your Library</div>
+                    <div class="plus"><img src="images/plus.svg" alt=""></div>
+                </div>
+                <div class="blocks">
+                    <div class="playlist block">
+                        <h5>Create your first playlist</h5>
+                        <p>It's easy, we'll help you</p>
+                        <button>Create playlist</button>
+                    </div>
+                    <div class="podcast block">
+                        <h5>Let's find some podcasts to follow</h5>
+                        <p>We'll keep you updated on new episodes</p>
+                        <button>Browse podcasts</button>
+                    </div>
+                </div>
+                <div class="links">
+                    <div>
+                        <a href="#">Legal</a>
+                        <a href="#">Safety & Privacy Center</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                    <div>
+                        <a href="#">About Ads</a>
+                        <a href="#">Accessibility</a>
+                    </div>
+                    <div class="cookie-link">
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+                <button class="lang">
+                    <img src="images/language.svg" alt="">
+                    <span>English</span>
+                </button>
+            </aside>
+        </div>
+
+        <div class="grid-item-3">
+            <div class="footer">
+                <div class="text">
+                    <h5>Preview of Spotify</h5>
+                    <p>Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.</p>
+                </div>
+                <button>Sign up free</button>
+            </div>
+        </div>
+
+        <div class="grid-item-4">
+            <div class="trending-songs">
+                <div class="trending-header">
+                    <h1>Trending Songs</h1>
+                    <p>show all</p>
+                </div>
+                <div class="trending-songs-carousel carousel">
+                    <div class="song card">
+                        <div class="song-img img">
+                            <img class="img" src="images/songs-cover-page/deshmere.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="song-des">
+                            <a href="#" class="song-name">Desh Mere(From "Bhuj The Pride Of India")</a>
+                            <div class="artists">
+                                <a href="#">Arijit singh</a>
+                                <a href="#">Arko</a>
+                                <a href="#">Manoj Muntashir</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="song card">
+                        <div class="song-img img">
+                            <img class="img" src="images/songs-cover-page/vm.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="song-des">
+                            <a href="#" class="song-name">Maa Tujhe Salaam</a>
+                            <div class="artists">
+                                <a href="#">A.R. Rahman</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="song card">
+                        <div class="song-img">
+                            <img class="img" src="images/songs-cover-page/tsd.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="song-des">
+                            <a href="#" class="song-name">Thodi Si Daaru</a>
+                            <div class="artists">
+                                <a href="#">AP Dhillon</a>
+                                <a href="#">Shreya Ghosal</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="song card">
+                        <div class="song-img">
+                            <img class="img" src="images/songs-cover-page/krishna.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="song-des">
+                            <a href="#" class="song-name">Shri Krishna Govind Hare Murari</a>
+                            <div class="artists">
+                                <a href="#">Jubin Nautiyal</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="song card">
+                        <div class="song-img">
+                            <img class="img" src="images/songs-cover-page/sapphire.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="song-des">
+                            <a href="#" class="song-name">Sapphire</a>
+                            <div class="artists">
+                                <a href="#">Ed Sheeran</a>
+                                <a href="#">Arijit singh</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="song card">
+                        <div class="song-img">
+                            <img class="img" src="images/songs-cover-page/deshmere.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="song-des">
+                            <a href="#" class="song-name">Desh Mere(From "Bhuj The Pride Of India")</a>
+                            <div class="artists">
+                                <a href="#">Arijit singh</a>
+                                <a href="#">Arko</a>
+                                <a href="#">Manoj Muntashir</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="popular-artists">
+                <div class="trending-header">
+                    <h1>Popular artists</h1>
+                    <p>show all</p>
+                </div>
+                <div class="popular-artists-carousel carousel">
+                    <div class="artist card">
+                        <div class="song-img">
+                            <img class="artist-img" src="images/artists/pritam.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="artist-des">
+                            <a href="">Pritam</a>
+                            <p>Artist</p>
+                        </div>
+                    </div>
+                    <div class="artist card">
+                        <div class="song-img">
+                            <img class="artist-img" src="images/artists/ar.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="artist-des">
+                            <a href="">AR Rahman</a>
+                            <p>Artist</p>
+                        </div>
+                    </div>
+                    <div class="artist card">
+                        <div class="song-img">
+                            <img class="artist-img" src="images/artists/arijit.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="artist-des">
+                            <a href="">Arijit Singh</a>
+                            <p>Artist</p>
+                        </div>
+                    </div>
+                    <div class="artist card">
+                        <div class="song-img">
+                            <img class="artist-img" src="images/artists/jigar.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="artist-des">
+                            <a href="">Sachin-Jigar</a>
+                            <p>Artist</p>
+                        </div>
+                    </div>
+                    <div class="artist card">
+                        <div class="song-img">
+                            <img class="artist-img" src="images/artists/vishal.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="artist-des">
+                            <a href="">Vishal-Shekhar</a>
+                            <p>Artist</p>
+                        </div>
+                    </div>
+                    <div class="artist card">
+                        <div class="song-img">
+                            <img class="artist-img" src="images/artists/atif.jpeg" alt="">
+                            <div class="play-btn">
+                                <img src="images/play-button.svg" class="play-btn-img">
+                            </div>
+                        </div>
+                        <div class="artist-des">
+                            <a href="">Atif Aslam</a>
+                            <p>Artist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="seperation"></div>
+
+            <footer class="main-footer">
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Jobs</a></li>
+                        <li><a href="#">For the Record</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Communities</h4>
+                    <ul>
+                        <li><a href="#">For Artists</a></li>
+                        <li><a href="#">Developers</a></li>
+                        <li><a href="#">Advertising</a></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">Vendors</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Useful links</h4>
+                    <ul>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Free Mobile App</a></li>
+                        <li><a href="#">Popular by Country</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Spotify Plans</h4>
+                    <ul>
+                        <li><a href="#">Premium Individual</a></li>
+                        <li><a href="#">Premium Duo</a></li>
+                        <li><a href="#">Premium Family</a></li>
+                        <li><a href="#">Premium Student</a></li>
+                        <li><a href="#">Spotify Free</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-socials">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </div>
+            </footer>
+
+            <div class="seperation"></div>
+
+            <div class="copywright">
+                &copy;2025 Spotify AB
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
